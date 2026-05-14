@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta name="viewport" content="width = 1050, user-scalable = no" />
+	<script type="text/javascript" src="extras/jquery.min.js"></script>
+	<script type="text/javascript" src="lib/turn.min.js"></script>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+	<link rel="stylesheet" href="css/basic.css">
+	<title>Total Nexus</title>
+	<link rel="icon" type="image/png" href="./assets/img/logo.jpg">
+	<style>
+		@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+
+		.bg-body-tertiary{
+			background-color: aqua !important;
+		}
+		.nav-link{
+			font-weight: 600;
+			color: #010010;
+			font-family: "Playfair Display SC", serif;
+		}
+		.navbar {
+    background-color: transparent;
+    z-index: 100;
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.navbar-toggler {
+    border: none; /* uklanja ljubičastu liniju */
+    background: none; /* providna pozadina, može i #010010 ako želiš */
+    padding: 0.5rem;
+    outline: none;
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    display: inline-block;
+    position: relative;
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar-toggler-icon::before {
+    top: -8px;
+}
+
+.navbar-toggler-icon::after {
+    top: 8px;
+}
+
+.nav-link.nav-gradient {
+    font-family: "Playfair Display SC", serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    background: linear-gradient(#5e6fa5, #eee, #44ce9b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin: 0 1rem;
+    text-align: center;
+}
+
+.navbar-nav {
+    flex-direction: row;
+    text-align: center
+}
+
+.navbar-nav-wrapper {
+    height: 100%;
+    padding: 0 1rem;
+}
+
+.navbar-nav-wrapper a {
+    white-space: nowrap;
+}
+
+.custom-navbar-links {
+  max-width: 1000px;
+  padding: 0 1rem;
+}
+
+.custom-left-link,
+.custom-right-link {
+  flex: 1;
+  min-width: 100px;
+}
+
+.custom-center-link {
+  flex-shrink: 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.logo{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    height: 120px;
+    width: auto;
+    /*animation: rotateAnimation 10s linear infinite; 
+    position: relative;
+    z-index: 1;*/
+}
+	</style>
+</head>
+<body>
+	<div class="col-md-12 header">
+            <img src="./assets/img/logo.jpg" class="logo" alt="logo">
+            <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid justify-content-center">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCentered"
+                aria-controls="navbarCentered" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-center" id="navbarCentered">
+                <div class="d-flex align-items-center position-relative w-100 flex-wrap justify-content-center custom-navbar-links">
+                    <a class="nav-link nav-gradient text-center custom-left-link" href="https://edgedpub.com/">EDGE PUB</a>
+
+                    <a class="nav-link nav-gradient text-center custom-center-link" href="https://edgedpub.com/total-nexus.php">TOTAL NEXUS</a>
+
+                    <a class="nav-link nav-gradient text-center custom-right-link" href="#">CONNECT WALLET</a>
+                </div>
+                </div>
+            </div>
+            </nav>
+        </div>
+<div class="flipbook-viewport">
+	<div class="container">
+		<div class="flipbook">
+			<!--main page-->
+			<div class="page1">
+				<p class="header-m">Total Nexus  <br/>Issue 0.0</p>
+				<img src="./assets/img/logo.jpg" class="main-page-img">
+				
+			</div>
+			<!--first page-->
+			<div class="page-poz-1">
+				<p class="green"><i>The field of practices is the total nexus of interconnected human practices</i> (R. Schatzki)</p>
+				<p class="green">Title and series number: The Rolling Stones 1</p>
+				<p class="green">Smart Contract: number of Smart Contract</p>
+				<p class="green">Publisher: EDGE DPUB LTD</p>
+				<p class="green">Web developer: Jelena Lukić</p>
+				<p class="green">Photographer: name</p>
+			</div>
+			<!--2nd page-->
+			<div class="page-poz-2">
+			</div>
+			<!--3th page-->
+			<div class="page-poz-1">
+				<div class="text-box-page">
+					<p>We are the Rolling Stones</p>				
+					<p>Our practice is rock music</p>
+				</div>
+			</div>
+			<!--4th page-->
+			<div class="page-poz-1">
+				<p class="biography">The Rolling Stones are an English rock band formed in London in 1962. Active for over six decades, they are one of the most popular and enduring bands of the rock era. In the early 1960s, the band pioneered the gritty, rhythmically driven sound that came to define hard rock. Their first stable line-up consisted of vocalist Mick Jagger, guitarist Keith Richards, multi-instrumentalist Brian Jones, bassist Bill Wyman, and drummer Charlie Watts. During their early years, Jones was the primary leader. Andrew Loog Oldham became their manager in 1963 and encouraged them to write their own songs. The Jagger–Richards partnership soon became the band's primary songwriting and creative force.
+				Rooted in blues and early rock and roll, the Rolling Stones started out playing covers and were at the forefront of the British Invasion in 1964, becoming identified with the youthful counterculture of the 1960s. They then found greater success with their own material, as "(I Can't Get No) Satisfaction", "Get Off of My Cloud" (both 1965), and "Paint It Black" (1966) became international number-one hits. Aftermath (1966), their first entirely original album, is often considered to be the most important of their early albums. In 1967, they had the double-sided hit "Ruby Tuesday"/"Let's Spend the Night Together" and experimented with psychedelic rock on Their Satanic Majesties Request.
+				The Rolling Stones are an English rock band formed in London in 1962. Active for over six decades, they are one of the most popular and enduring bands of the rock era. In the early 1960s, the band pioneered the gritty, rhythmically driven sound that came to define hard rock. Their first stable line-up consisted of vocalist Mick Jagger, guitarist Keith Richards, multi-instrumentalist Brian Jones, bassist Bill Wyman, and drummer Charlie Watts. During their early years, Jones was the primary leader. Andrew Loog Oldham became their manager in 1963 and encouraged them to write their own songs. The Jagger–Richards partnership soon became the band's primary songwriting and creative force.
+				Rooted in blues and early rock and roll, the Rolling Stones started out playing covers and were at the forefront of the British Invasion in 1964, becoming identified with the youthful counterculture of the 1960s. They then found greater success with their own material, as "(I Can't Get No) Satisfaction", "Get Off of My Cloud" (both 1965), and "Paint It Black" (1966) became international number-one hits. Aftermath (1966), their first entirely original album, is often considered to be the most important of their early albums. In 1967, they had the double-sided hit "Ruby Tuesday"/"Let's Spend the Night Together" and experimented with psychedelic rock on Their Satanic Majesties Request.
+			 
+				</p>
+			</div>
+			<!--5thd page-->
+			<div class="page-poz-1">
+				<img src="./assets/second/2.jpg">
+			</div>
+			<!--6th page-->
+			<div class="page-poz-2">
+				<video width="100%" height="auto" controls loop id="video0">
+					<source src="./assets/second/videos/video1.mp4" type="video/mp4">
+				</video>				
+			</div>
+			<!--7th page-->
+			<div class="page-poz-1">
+				<img src="./assets/second/4.jpg">
+			</div>
+			<!--8th page-->
+			<div class="page-poz-2">
+				<img src="./assets/second/5.jpg">
+			</div>
+			<!--9th page-->
+			<div class="page-poz-1">
+				<img src="./assets/second/6.jpg">
+			</div>
+			<!--10th page-->
+			<div class="page-poz-2">
+				<img src="./assets/second/7.jpg">
+			</div>
+			<!--11th page-->
+			<div class="page-poz-1">
+				<img src="./assets/second/8.jpg">
+			</div>
+			<!--12th page-->
+			<div class="page-poz-2">
+				<img src="./assets/second/9.jpg">
+			</div>
+			<!--13th page-->
+			<div class="page-poz-2">
+				<img src="./assets/second/10.jpg">
+			</div>
+			<!--14th page-->
+			<div class="page-poz-2">
+				<img src="./assets/second/1.jpg">
+			</div>
+			<!--last page-->
+			<div class="page-poz-last">
+				
+			</div>
+		</div>
+	</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+
+<script type="text/javascript">
+
+function loadApp() {
+
+	// Create the flipbook
+
+	$('.flipbook').turn({
+			// Width
+
+			width:922,
+			
+			// Height
+
+			height:600,
+
+			// Elevation
+
+			elevation: 50,
+			
+			// Enable gradients
+
+			gradients: true,
+			
+			// Auto center this flipbook
+
+			autoCenter: true
+
+	});
+}
+
+// Load turn.js
+
+loadApp()
+
+</script>
+
+</body>
+</html>
